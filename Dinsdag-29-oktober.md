@@ -1,5 +1,0 @@
-- queries in applicatie geladen
-- locaties uit de query in een menu geladen
-- locaties doorgegeven naar list-component
-- gastcollege voorhoede over frameworks
-- 
