@@ -2,6 +2,10 @@
 
 The image below shows the component structure of my application. Everthing is loaded in the Appcomponent. Because I haven't implemented a clickable map yet, the application uses a menu to select locations. That's why, at this point, the location menu is rendered within the 'locationsMapComponent. The image above shows what the different components look like in production.
 
+![component structure](https://github.com/lennartdeknikker/frontend-applications/blob/master/wiki-resources/component%20structure/structure.png)
+
+Each component has specific tasks. I tried to build the application in a way API calls are done in the right components, thus not slowing down the application when data is not needed.
+
 ## AppComponent
 This component contains the entire application. It contains the header with a link to the Volkenkunde website and the name of the application and the locations map. The header was meant to show instructions on how to use the application, but that has not yet been implemented. 
 
@@ -13,5 +17,3 @@ This component shows a list of all the statues that correspond to the selected l
 
 ## Detail Component
 This component shows detailed info about selected statues. This info is obtained by the statues list component, but get's passed whenever a listed statue is clicked.
-
-![component structure](https://github.com/lennartdeknikker/frontend-applications/blob/master/wiki-resources/component%20structure/structure.png)
