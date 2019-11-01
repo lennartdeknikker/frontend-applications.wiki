@@ -1,1 +1,1 @@
-Check out the application [here](http://www.volkenkunde.lenn4rt.com)
+Check out the application [here](https://volkenkunde.lenn4rt.com/)
