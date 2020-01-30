@@ -9,6 +9,11 @@
 * [Application design][Application design]
 * [Application structure][Application structure]
 * [Deployment][Deployment]
+### Building the different components
+* [Building the Map component][Building the Map component]
+* [Building the List view][Building the List view]
+* [Building the Detail view][Building the Detail view]
+
 ## Reflection
 * [Angular Review][Angular Review]
 
@@ -22,5 +27,9 @@
 [Application design]: https://github.com/lennartdeknikker/frontend-applications/wiki/Application-design
 [Application structure]: https://github.com/lennartdeknikker/frontend-applications/wiki/Application-structure
 [Deployment]: https://github.com/lennartdeknikker/frontend-applications/wiki/Deployment
+
+[Building the Map component]: https://github.com/lennartdeknikker/frontend-applications/wiki/Building-the-map-component
+[Building the List view]: https://github.com/lennartdeknikker/frontend-applications/wiki/Building-the-list-view
+[Building the Detail view]: https://github.com/lennartdeknikker/frontend-applications/wiki/Building-the-detail-view
 
 [Angular Review]: https://github.com/lennartdeknikker/frontend-applications/wiki/Angular-Review
