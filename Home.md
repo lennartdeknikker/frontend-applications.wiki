@@ -10,6 +10,7 @@
 * [Application structure][Application structure]
 * [Deployment][Deployment]
 ### Building the different components
+* [Building the main app component][Building the main app component]
 * [Building the Map component][Building the Map component]
 * [Building the List view][Building the List view]
 * [Building the Detail view][Building the Detail view]
@@ -28,6 +29,7 @@
 [Application structure]: https://github.com/lennartdeknikker/frontend-applications/wiki/Application-structure
 [Deployment]: https://github.com/lennartdeknikker/frontend-applications/wiki/Deployment
 
+[Building the main app component]: https://github.com/lennartdeknikker/frontend-applications/wiki/Building-the-main-app-component
 [Building the Map component]: https://github.com/lennartdeknikker/frontend-applications/wiki/Building-the-map-component
 [Building the List view]: https://github.com/lennartdeknikker/frontend-applications/wiki/Building-the-list-view
 [Building the Detail view]: https://github.com/lennartdeknikker/frontend-applications/wiki/Building-the-detail-view
