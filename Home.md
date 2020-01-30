@@ -1,5 +1,26 @@
-Welcome to the frontend-applications wiki on building an application for the [Museum of Volkenkunde](https://www.volkenkunde.nl/en)!
+# Documentation
+* [Introduction][introduction]
+## Project Info
+* [Concept][concept]
+* [Screenshots][screenshots]
+* [Course log][Course log]
+## Building the visualisation
+* [Used SPARQL queries][Used SPARQL queries]
+* [Application design][Application design]
+* [Application structure][Application structure]
+* [Deployment][Deployment]
+## Reflection
+* [Angular Review][Angular Review]
 
-This application is made as an assignment for the course Frontend Applications in the study of Communication & Multimedia Design at the University of Applied Sciences in Amsterdam. In cooperation with the Museum of Volkenkunde, the assignment entails building an application that makes use of their newly published collection database using Angular as a framework.
+[introduction]: https://github.com/lennartdeknikker/frontend-applications/wiki/Introduction
 
-This wiki provides additional information on the building process and featured components of this application.
+[concept]: https://github.com/lennartdeknikker/frontend-applications/wiki/Concept
+[screenshots]: https://github.com/lennartdeknikker/frontend-applications/wiki/Screenshots
+[Course log]: https://github.com/lennartdeknikker/frontend-applications/wiki/Course-log
+
+[Used SPARQL queries]: https://github.com/lennartdeknikker/frontend-applications/wiki/SPARQL-Queries
+[Application design]: https://github.com/lennartdeknikker/frontend-applications/wiki/Application-design
+[Application structure]: https://github.com/lennartdeknikker/frontend-applications/wiki/Application-structure
+[Deployment]: https://github.com/lennartdeknikker/frontend-applications/wiki/Deployment
+
+[Angular Review]: https://github.com/lennartdeknikker/frontend-applications/wiki/Angular-Review
