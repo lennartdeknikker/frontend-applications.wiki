@@ -1,4 +1,4 @@
-Welcome to the frontend-applications wiki on building an application for the Museum of Volkenkunde!
+Welcome to the frontend-applications wiki on building an application for the [Museum of Volkenkunde](https://www.volkenkunde.nl/en)!
 
 This application is made as an assignment for the course Frontend Applications in the study of Communication & Multimedia Design at the University of Applied Sciences in Amsterdam. In cooperation with the Museum of Volkenkunde, the assignment entails building an application that makes use of their newly published collection database using Angular as a framework.
 
